@@ -1,0 +1,47 @@
+.footer {
+    width: 1351px;
+    height: 60px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 23.996px;
+    padding: 14px 0px 16px;
+    background-color: #222;
+    display: flex;
+}
+
+.footer-box-one {
+    width: 570px;
+    height: 24px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 23.996px;
+    margin-left: 106px;
+    display: flex;
+    gap: 4px;
+
+}
+
+.footer-box-two {
+    width: 570px;
+    height: 30px;
+    align-items: center;
+    color: #fff;
+    display: flex;
+    font-size: 14px;
+    justify-content: flex-end;
+    line-height: 23.996px;
+    padding: 0px 15px;
+    text-align: right;
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: #fff;
+    font-family: "Open Sans";
+    font-size: 17px;
+    line-height: 30px;
+    margin: 0px 8px;
+    text-align: center;
+}

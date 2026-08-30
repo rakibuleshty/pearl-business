@@ -1,0 +1,75 @@
+.hero {
+    width: 1351px;
+    height: 748px;
+    color: #222;
+    line-height: 23.996px;
+    position: relative;
+}
+
+.hero-content-header {
+    position: absolute;
+    top: 147px;
+    left: 121px;
+    width: 480px;
+}
+
+.hero-title {
+    width: 430px;
+    height: 72px;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 36px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.hero-description {
+    width: 480px;
+    height: 52px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300px;
+    line-height: 26px;
+    text-align: left;
+    margin-top: 28px;
+}
+
+.hero-button-header {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-button-one {
+    width: 157px;
+    height: 57px;
+    background-color: #ea3a60;
+    border-color: #ea3a60;
+    border-style: solid;
+    border-width: 2px;
+    color: #fff;
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 40px;
+    padding: 7px 35px 6px;
+    text-align: left;
+    margin-top: 58px;
+}
+
+.hero-button-two {
+    width: 159px;
+    height: 57px;
+    border-color: #ea3a60;
+    border-style: solid;
+    border-width: 2px;
+    color: #fff;
+    font-family: Montserrat;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 40px;
+    padding: 7px 35px 6px;
+    text-align: left;
+    margin-top: 58px;
+}

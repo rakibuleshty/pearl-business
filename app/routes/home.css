@@ -1,0 +1,17 @@
+.layout {
+  width: 1351px;
+  height: 6725px;
+  color: #222;
+  font-size: 14px;
+  line-height: 23.996px;
+}
+
+.background-image {
+  width: 1351px;
+  min-height: 887px;
+
+  background-image: url("/revslide1.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}

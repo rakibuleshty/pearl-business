@@ -1,0 +1,89 @@
+.navbar {
+    width: 1351px;
+    height: 139px;
+    background-position: 0px 0px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 23.966px;
+    padding: 52px 121px;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.logo-header {
+    width: 309px;
+    height: 35px;
+    align-items: center;
+    color: #fff;
+    display: flex;
+    font-size: 14px;
+    justify-content: flex-start;
+    line-height: 23.996px;
+}
+
+.logo {
+    width: 224px;
+    height: 35px;
+    color: #fff;
+    display: inline;
+    font-size: 14px;
+    line-height: 23.996px;
+}
+
+.menu-header {
+    width: 801px;
+    height: 35px;
+    align-items: center;
+    color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    line-height: 23.996px;
+}
+
+.menu {
+    color: #fff;
+    font-family: "Montserrat";
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 23.996px;
+    padding: 0px 20px;
+}
+
+.cart-header {
+    width: 30px;
+    height: 30px;
+    background-color: #ea3a61;
+    border-color: #ea3a61;
+    border-radius: 50%;
+    border-style: solid;
+    border-width: 1px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 28px;
+    text-align: center;
+    position: relative;
+}
+
+.cart {
+    width: 15px;
+    height: 16px;
+    color: #fff;
+    display: inline-block;
+    line-height: 16px;
+    text-align: center;
+}
+
+.span {
+    width: 18px;
+    height: 18px;
+    background-color: #ea3a61;
+    border-radius: 9px;
+    color: #fff;
+    font-size: 11px;
+    line-height: 18px;
+    padding: 0px 5px;
+    text-align: center;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+}
